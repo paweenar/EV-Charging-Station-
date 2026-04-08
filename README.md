@@ -40,11 +40,8 @@ To develop a system that simplifies EV charging station management, including bo
 
 ---
 
-## 👩‍💻 Team
-ทินกร รอยพยอม (Project Manager)
-แมรี่เกรช เฮอแนนเดซ์ (Developer)
-ปวีณ์กร แก้ววัฒนะ (Tester)
-ปวีณา บุญกอบ (me,System Analys)
+## 👩‍💻 Auctor
+ Paweenar Boonkob
 
 ---
 
